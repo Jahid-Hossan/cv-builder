@@ -114,6 +114,7 @@ export default function Home() {
           <li><Link href="/blog/how-to-list-skills-on-resume">List your skills on a resume</Link></li>
           <li><Link href="/blog/resume-with-no-experience">Build a resume with no experience</Link></li>
           <li><Link href="/blog/student-resume-guide">Prepare a student resume</Link></li>
+          <li><Link href="/blog/education-on-resume">Write education on a resume</Link></li>
           <li><Link href="/blog/tailor-resume-job-description">Tailor your resume to a job description</Link></li>
         </ul>
       </section>

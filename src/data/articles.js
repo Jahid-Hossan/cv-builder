@@ -261,12 +261,106 @@ export const articles = [
             ]
           }
         ]
+      },
+      {
+        "heading": "Formats at a glance",
+        "paragraphs": [
+          "Each format organizes the same evidence differently. Choose the one that makes the reader's job easiest for this application."
+        ],
+        "table": {
+          "caption": "Resume formats compared",
+          "columns": [
+            "Format",
+            "Best when",
+            "Watch out for"
+          ],
+          "rows": [
+            [
+              "Reverse chronological",
+              "Recent roles demonstrate suitability for the job",
+              "Older unrelated roles still need short, accurate entries"
+            ],
+            [
+              "Combination",
+              "Skills need context, for example in a career change",
+              "Skill claims still need examples in experience, projects or education"
+            ],
+            [
+              "Skills-focused",
+              "A portfolio or unusual instructions call for grouping by capability",
+              "Dates and employment context become harder to find; keep a concise timeline"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Worked examples: three applicants, three formats",
+        "paragraphs": [
+          "These fictional applicants show how the choice follows the evidence, not the other way round."
+        ],
+        "subsections": [
+          {
+            "heading": "Operations applicant with steady progression",
+            "paragraphs": [
+              "A recent coordinator role followed by an earlier assistant role suits reverse chronological order. The recent role receives the most detail, the earlier role a short entry, then education and skills. The reader sees the progression without reconstructing dates."
+            ]
+          },
+          {
+            "heading": "Career changer from retail to office coordination",
+            "paragraphs": [
+              "A combination format works here: a short opening section emphasizes scheduling, record keeping and customer communication, and the work history then explains how those skills were used in retail supervision. Each section adds a different kind of evidence instead of repeating the same text."
+            ]
+          },
+          {
+            "heading": "First job with projects and education",
+            "paragraphs": [
+              "With no paid employment to show, an education-first layout with a project section is easier to understand than a long set of unsupported skill claims. Projects and education provide the main evidence, labelled accurately as coursework or projects rather than employment."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Frequently asked questions about resume formats",
+        "faq": true,
+        "subsections": [
+          {
+            "heading": "Which resume format is best?",
+            "paragraphs": [
+              "The one that makes your most relevant evidence easiest to find. Reverse chronological order suits most applicants with steady work history; a combination format helps a career changer connect transferable experience; a skills-focused document suits only specific instructions or portfolios. Start from the employer's instructions and what you actually have to show."
+            ]
+          },
+          {
+            "heading": "Can I mix formats?",
+            "paragraphs": [
+              "Yes, within reason. A combination format is itself a mix: a focused skills or summary section with a visible work history. Keep the structure easy to follow, and make sure every section adds a different kind of evidence rather than repeating the same claims."
+            ]
+          },
+          {
+            "heading": "How long should my resume be?",
+            "paragraphs": [
+              "Long enough to give a clear account of the experience the application needs, and no longer. Do not compress a resume to one page at the expense of readability, and do not add a second page just to appear experienced. Remove repeated or unrelated details before shrinking typography."
+            ]
+          },
+          {
+            "heading": "Does the format affect ATS parsing?",
+            "paragraphs": [
+              "Structure matters more than visual style. A simple layout with familiar headings is easier for a person to scan and gives parsing software the best chance of reading sections correctly. No format or template can guarantee successful parsing, so review any fields the portal extracts."
+            ]
+          },
+          {
+            "heading": "Can I reorder the sections?",
+            "paragraphs": [
+              "Yes. The opening should make your name and contact details easy to find; after that, give priority to the evidence most relevant to the application. In CV Builder you can reorder sections without changing the content, so try two orders and compare which first page shows the relevant qualification or contribution sooner."
+            ]
+          }
+        ]
       }
     ],
     "relatedPosts": [
       "achievement-based-resume-bullets",
       "resume-checklist",
-      "best-fonts-for-resume"
+      "best-fonts-for-resume",
+      "education-on-resume"
     ]
   },
   {
@@ -529,12 +623,110 @@ export const articles = [
             ]
           }
         ]
+      },
+      {
+        "heading": "ATS checks at a glance",
+        "paragraphs": [
+          "Use this table as a final check before uploading. No single step guarantees parsing, but each one removes a common cause of extraction failure."
+        ],
+        "table": {
+          "caption": "Checks that help an ATS read your resume",
+          "columns": [
+            "Check",
+            "What to do",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Standard headings",
+              "Use headings such as Experience, Education, Skills and Certifications",
+              "Parsers recognize familiar headings; creative labels can miscategorize a section"
+            ],
+            [
+              "Simple layout",
+              "Prefer a clean single-column structure with standard margins",
+              "Multi-column designs can interleave text from different sections"
+            ],
+            [
+              "Selectable text",
+              "Export a PDF with selectable text, or the file type the employer requests",
+              "Image-only pages give the parser no text to extract"
+            ],
+            [
+              "Keywords in context",
+              "Name tools and qualifications inside experience bullets",
+              "Terms carry more weight with screeners when they appear in a real accomplishment"
+            ],
+            [
+              "Review portal fields",
+              "Check every auto-filled field before submitting",
+              "Manual corrections overwrite parsing errors"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Worked example: matching a posting without stuffing",
+        "paragraphs": [
+          "A fictional customer support coordinator posting asks for CRM case handling, scheduling, and weekly reporting. The evidence note below turns those terms into material for bullets, rather than a list to paste into the document."
+        ],
+        "subsections": [
+          {
+            "heading": "From posting to evidence note",
+            "paragraphs": [
+              "CRM case handling; part-time support role; logged customer setup questions in the team CRM and followed each case until it was resolved. Scheduling; same role; coordinated engineer visit slots and confirmed appointments by phone. Weekly reporting; same role; prepared a short weekly summary of open cases for the team lead. Each line names the term, where it was used, and what was actually done."
+            ]
+          },
+          {
+            "heading": "A bullet that names the tool in context",
+            "paragraphs": [
+              "Logged customer setup questions in the team CRM, followed each case to resolution, and prepared a weekly summary of open cases for the team lead. The sentence names the tool and the work without claiming a result that cannot be verified. A second bullet could cover scheduling separately, so each claim stays easy to check in an interview."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Frequently asked questions about ATS resumes",
+        "faq": true,
+        "subsections": [
+          {
+            "heading": "Does an ATS automatically reject resumes?",
+            "paragraphs": [
+              "Not usually in the way online discussion suggests. An ATS is mainly an organizational database: it parses files into searchable fields so recruiters can filter by criteria such as location, experience or tools. A resume that fails to parse may simply not appear in those searches, which is why standard headings and selectable text matter."
+            ]
+          },
+          {
+            "heading": "Will a designed template fail an ATS check?",
+            "paragraphs": [
+              "A visual style alone does not decide parsing. What causes problems is structure: multi-column layouts that interleave text, qualifications inside images or text boxes, and non-standard headings. A simple layout with familiar headings gives the parser the best chance, but no template can promise machine-readable output."
+            ]
+          },
+          {
+            "heading": "Should I submit a PDF or a Word file?",
+            "paragraphs": [
+              "Follow the employer's instructions. If the posting requests a Word document or plain text file, submit that format rather than forcing a PDF. CV Builder exports PDFs with selectable text, which preserves the layout, but ATS parsing is not guaranteed for any file type."
+            ]
+          },
+          {
+            "heading": "Do I need to match every keyword in the posting?",
+            "paragraphs": [
+              "No. Match the qualifications you genuinely hold, and show where you used them. A term in a skills list plus a supporting bullet is more useful than the same term repeated mechanically. Leave out a term you cannot explain confidently, and describe adjacent experience in precise language."
+            ]
+          },
+          {
+            "heading": "How can I check what the ATS extracted?",
+            "paragraphs": [
+              "Review the auto-filled profile fields on the portal's confirmation screen before submitting. Check employer names, job titles and dates landed in the correct boxes, and correct any truncated description or jumbled contact detail directly in the portal. Your manual inputs overwrite parsing errors."
+            ]
+          }
+        ]
       }
     ],
     "relatedPosts": [
       "resume-format-guide",
       "tailor-resume-job-description",
-      "achievement-based-resume-bullets"
+      "achievement-based-resume-bullets",
+      "education-on-resume"
     ]
   },
   {
@@ -1337,7 +1529,8 @@ export const articles = [
     "relatedPosts": [
       "achievement-based-resume-bullets",
       "common-resume-mistakes",
-      "resume-checklist"
+      "resume-checklist",
+      "education-on-resume"
     ]
   },
   {
@@ -1389,7 +1582,37 @@ export const articles = [
               "Include specialized methodologies and domain frameworks—such as Agile Scrum, ITIL, GAAP Accounting, or GDPR Compliance—that demonstrate mastery of industry-specific operational standards."
             ]
           }
-        ]
+        ],
+        "table": {
+          "caption": "Skill categories and where to show them",
+          "columns": [
+            "Category",
+            "Example skills",
+            "Where to show them"
+          ],
+          "rows": [
+            [
+              "Technical tools",
+              "Programming languages, database systems, developer tools",
+              "Skills section, then inside experience bullets"
+            ],
+            [
+              "Methods and frameworks",
+              "Agile Scrum, ITIL, GAAP Accounting, GDPR Compliance",
+              "Skills section, supported by project or work examples"
+            ],
+            [
+              "Operational processes",
+              "Scheduling, record keeping, reporting",
+              "Experience bullets that show the process in use"
+            ],
+            [
+              "Interpersonal skills",
+              "Customer communication, coordination, training",
+              "Experience bullets, not a bare list; show the situation"
+            ]
+          ]
+        }
       },
       {
         "heading": "Avoiding the proficiency rating trap",
@@ -1450,6 +1673,62 @@ export const articles = [
             "heading": "Reviewing readability in PDFs",
             "paragraphs": [
               "Inspect the exported PDF file at 100% zoom to verify that skill tag margins and spacing look crisp and legible without accidental line breaks or text clipping."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Worked example: a skills section with evidence",
+        "paragraphs": [
+          "A fictional junior analyst shows the difference between a list and a categorized section. The skills are the same in both versions; only the organization and the proof change."
+        ],
+        "subsections": [
+          {
+            "heading": "Before: an uncategorized list",
+            "paragraphs": [
+              "Excel, SQL, Python, reporting, dashboards, communication, teamwork, problem solving, data entry, scheduling. Ten words in one paragraph tell the reader little: core tools sit beside basic tasks, and nothing shows where any skill was used."
+            ]
+          },
+          {
+            "heading": "After: categories with proof",
+            "paragraphs": [
+              "Tools: Excel, SQL, Python. Methods: weekly reporting, dashboard reviews. The experience section carries the proof: Built a small scheduling tracker in Python, ran SQL queries for weekly stock reports, and documented the results for the team. A reader can now verify every important claim in context instead of taking a list on trust."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Frequently asked questions about listing skills",
+        "faq": true,
+        "subsections": [
+          {
+            "heading": "How many skills should I list?",
+            "paragraphs": [
+              "Enough to cover the role's baseline requirements, and no more. Dumping thirty unrelated skills into a single comma-separated paragraph creates an illegible wall of text. Organize proficiencies into logical categories, and remove entry-level or obsolete tools that dilute the impact of your stronger skills."
+            ]
+          },
+          {
+            "heading": "Should I rate my skills with stars or percentages?",
+            "paragraphs": [
+              "No. Graphic skill ratings such as five-star icons or progress bars are deeply flawed: 85% Python means different things to different readers, and ATS software cannot parse graphic bars at all. Replace meters with honest, contextual categorization such as Proficient and Familiar."
+            ]
+          },
+          {
+            "heading": "Can I list a skill I learned but never used at work?",
+            "paragraphs": [
+              "Yes, if you can show it in use somewhere. Build an independent project and feature it prominently in a dedicated projects section, or cite coursework accurately. A skill should never appear in complete isolation from the rest of your resume."
+            ]
+          },
+          {
+            "heading": "Should soft skills go in the skills section?",
+            "paragraphs": [
+              "Only with evidence nearby. A claim such as communication means little on its own. Show it in an experience bullet that describes the situation: coordinated engineer visit slots and confirmed appointments by phone, for example. Let the work validate the claim."
+            ]
+          },
+          {
+            "heading": "How do I keep my skills section current?",
+            "paragraphs": [
+              "Review the skills bank regularly against contemporary industry standards. Retaining deprecated frameworks or retired programming versions can signal that your toolkit has not evolved. Prune obsolete technologies and introductory tools, and reorder categories so your strongest, daily-use skills come first."
             ]
           }
         ]
@@ -1580,7 +1859,8 @@ export const articles = [
     "relatedPosts": [
       "student-resume-guide",
       "resume-format-guide",
-      "how-to-list-skills-on-resume"
+      "how-to-list-skills-on-resume",
+      "education-on-resume"
     ]
   },
   {
@@ -1703,7 +1983,8 @@ export const articles = [
     "relatedPosts": [
       "resume-with-no-experience",
       "resume-format-guide",
-      "resume-checklist"
+      "resume-checklist",
+      "education-on-resume"
     ]
   },
   {
@@ -1968,7 +2249,42 @@ export const articles = [
               "Mark an explicitly required license or certification separately from a preferred software package. Check whether you actually satisfy the requirement before deciding how to phrase it. If a posting requests advanced spreadsheet skills and you have only used basic formulas, describe your current ability honestly. A missing qualification is information for your application decision, not an invitation to add an unsupported claim."
             ]
           }
-        ]
+        ],
+        "table": {
+          "caption": "Types of keywords in a job posting",
+          "columns": [
+            "Keyword type",
+            "Where it appears",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Job function",
+              "Responsibilities",
+              "Inventory reconciliation"
+            ],
+            [
+              "Software or equipment",
+              "Required qualifications",
+              "Excel"
+            ],
+            [
+              "Method",
+              "Responsibilities or preferred qualifications",
+              "Weekly reporting"
+            ],
+            [
+              "Credential",
+              "Required qualifications",
+              "A license the posting explicitly requires"
+            ],
+            [
+              "Industry knowledge",
+              "Responsibilities",
+              "Supplier communication"
+            ]
+          ]
+        }
       },
       {
         "heading": "Connect each keyword to evidence",
@@ -2019,6 +2335,62 @@ export const articles = [
         "paragraphs": [
           "Return to your evidence note and check each required term against the draft. Confirm that your most relevant experience is easy to find, that abbreviations are clear, and that every claim is supportable. Review spelling, dates, and the employer's upload instructions. Keep a copy of the version you send so that interview preparation uses the same wording. Tailoring a second application should start from your accurate master record.",
           "For the next step, use the related guides on tailoring a resume to a job description, listing skills, and writing achievement-based bullets. They help turn your keyword note into an organized document. Open the resume builder below to assemble your draft, then compare the templates for a layout that keeps the evidence readable. Before submitting, choose the file format the employer requests and check the uploaded result."
+        ]
+      },
+      {
+        "heading": "Worked example: from posting to finished bullets",
+        "paragraphs": [
+          "Using the same fictional operations coordinator posting, the evidence note becomes two finished bullets. Both name keywords from the posting inside real work, and neither invents a performance figure."
+        ],
+        "subsections": [
+          {
+            "heading": "The evidence note",
+            "paragraphs": [
+              "Inventory reconciliation; part-time store role; compared shelf counts with the stock register and flagged discrepancies. Excel; same role; updated an Excel inventory register and prepared a weekly exception report. Supplier communication; same role; followed up outstanding purchase orders with suppliers by phone and email. Each line pairs one term with the setting and the work performed."
+            ]
+          },
+          {
+            "heading": "Two finished bullets",
+            "paragraphs": [
+              "Compared shelf counts with the stock register, flagged discrepancies, and updated the Excel inventory register. Prepared a weekly exception report and followed up outstanding purchase orders with suppliers. The posting's terms appear inside sentences a reader can check, and the bullets stay honest about the scale of the work."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Frequently asked questions about resume keywords",
+        "faq": true,
+        "subsections": [
+          {
+            "heading": "How many keywords should my resume include?",
+            "paragraphs": [
+              "There is no reliable target number or density percentage. Count meaningful coverage instead: have you clearly named the relevant qualifications you possess, and does the resume explain where you used them? A term can appear in a skills list and a supporting bullet when both uses add information."
+            ]
+          },
+          {
+            "heading": "Should I copy the job description into my resume?",
+            "paragraphs": [
+              "No. A copied job description cannot replace evidence of your skills, and pasting the complete posting, especially hidden in white text, can disqualify an application. Use the posting's language to describe work you actually did, in your own sentences."
+            ]
+          },
+          {
+            "heading": "What if I only partly meet a requirement?",
+            "paragraphs": [
+              "Describe your current ability honestly. If a posting requests advanced spreadsheet skills and you have only used basic formulas, say so in precise language. A missing qualification is information for your application decision, not an invitation to add an unsupported claim."
+            ]
+          },
+          {
+            "heading": "Do abbreviations matter?",
+            "paragraphs": [
+              "When a relevant term commonly has an abbreviation, consider including both once, for example customer relationship management (CRM). Follow the employer's spelling when it accurately describes your experience, and do not multiply variations throughout every section."
+            ]
+          },
+          {
+            "heading": "Can keywords fix a bad file format?",
+            "paragraphs": [
+              "No. Keyword wording cannot fix unreadable file contents. Follow the employer's accepted file types and review any fields populated after upload. CV Builder exports PDFs with selectable text, but it does not guarantee ATS parsing."
+            ]
+          }
         ]
       }
     ],
@@ -2107,6 +2479,103 @@ export const articles = [
         "paragraphs": [
           "Use the plain heading Education and keep each entry visually consistent. Avoid turning the section into a dense table of grades, dates, and abbreviations. Compare the available templates for a layout that gives your qualification enough space without pushing stronger experience off the page. Check that long institution names and ongoing-study dates remain readable in the preview and in the exported document.",
           "Remember that CV Builder's current download is a PDF with selectable text. A clear visual education section does not guarantee that an application system will extract it. Follow the employer's requested format and inspect any education fields populated after upload. Open the builder below to organize your own entries, and use the related student, no-experience, and format guides to decide how much academic detail this application needs."
+        ]
+      },
+      {
+        "heading": "What to include by applicant type",
+        "paragraphs": [
+          "The right amount of detail depends on what else the resume can show. This table summarizes the usual balance; the vacancy instructions take priority."
+        ],
+        "table": {
+          "caption": "Education detail by applicant type",
+          "columns": [
+            "Applicant type",
+            "Lead with",
+            "Education placement",
+            "Detail to include"
+          ],
+          "rows": [
+            [
+              "Recent graduate or student",
+              "Education and relevant projects",
+              "Near the top, after contact details",
+              "Degree, institution, expected or awarded date, selected coursework and projects"
+            ],
+            [
+              "Experienced professional",
+              "Work experience",
+              "After the experience section",
+              "Qualification, institution and completion date; keep it short"
+            ],
+            [
+              "Career changer with a new qualification",
+              "The new qualification, when it is central to the move",
+              "Before earlier, unrelated experience",
+              "New qualification first, with issuer and date; earlier study in brief"
+            ],
+            [
+              "First job with no paid experience",
+              "Education and projects",
+              "Near the top",
+              "Coursework, projects and any placement, labelled accurately"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Worked examples: two education entries",
+        "paragraphs": [
+          "These fictional entries show the same structure at two career stages. Replace every detail with your own verified facts."
+        ],
+        "subsections": [
+          {
+            "heading": "Recent graduate",
+            "paragraphs": [
+              "Bachelor of Science in Information Systems; Example University, Riyadh; June 2026. Relevant coursework: database design, business statistics. Course project: designed a small inventory database, wrote SQL queries for stock reports, and documented the table relationships. The entry leads with the qualification, then adds only the coursework and project that support the application."
+            ]
+          },
+          {
+            "heading": "Experienced professional",
+            "paragraphs": [
+              "Diploma in Business Administration; Example College; 2018. One line is enough here: the work history above it carries the application, and the education entry only confirms the underlying qualification. A short entry also keeps the section from pushing stronger experience off the page."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Frequently asked questions about education on a resume",
+        "faq": true,
+        "subsections": [
+          {
+            "heading": "Where should education go on a resume?",
+            "paragraphs": [
+              "Near the top when it is your strongest evidence, for example as a student or recent graduate with little relevant employment. After the experience section when substantial relevant work should be seen first. A career changer may lead with a new qualification when it is central to the move. There is no fixed position that suits every applicant."
+            ]
+          },
+          {
+            "heading": "Should I include my GPA?",
+            "paragraphs": [
+              "Include it when the employer requests it, or when a recent academic result meaningfully strengthens your application. Show the scale where necessary, such as GPA: 3.6/4.0, and check the official record rather than rounding casually. For an experienced professional, current work evidence may make a GPA unnecessary."
+            ]
+          },
+          {
+            "heading": "How do I list a degree I have not finished?",
+            "paragraphs": [
+              "State the status honestly. For ongoing study, write the genuine expected completion date, for example Expected June 2027. For a paused program, wording such as Coursework toward a Bachelor of Arts in Economics, 2023–2024 makes the status clear. Do not list an unfinished degree as awarded."
+            ]
+          },
+          {
+            "heading": "Should I list every course I took?",
+            "paragraphs": [
+              "No. Choose a few courses directly connected to the responsibilities of the role. Course titles alone should not imply professional expertise, and an exhaustive first-year list adds little. If you applied the learning in a project, explain that activity separately."
+            ]
+          },
+          {
+            "heading": "Do I need to list high school?",
+            "paragraphs": [
+              "Usually not once you hold a higher qualification, unless the employer specifically asks for it or your schooling is your most recent education. Keep the section focused on the qualifications that support this application."
+            ]
+          }
         ]
       }
     ],

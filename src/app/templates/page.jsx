@@ -1,3 +1,4 @@
+import Link from "../../components/SiteLink";
 import { pageMetadata } from "../../config/site";
 import TemplateGallery from "../../components/TemplateGallery";
 
@@ -16,6 +17,11 @@ export default function Page() {
         Choose a starting point. Switch any time—your experience comes with you.
       </p>
       <TemplateGallery />
+      <p className="gallery-intro">
+        Choosing a layout is only part of the document. Our guide to{" "}
+        <Link href="/blog/education-on-resume">writing education on a resume</Link>{" "}
+        explains where the section belongs and what to include.
+      </p>
     </main>
   );
 }

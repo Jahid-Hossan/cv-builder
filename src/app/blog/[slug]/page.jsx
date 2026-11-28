@@ -14,6 +14,16 @@ const contextualLinks = {
     ["first job", "resume-with-no-experience"],
     ["a student applying for a placement", "student-resume-guide"],
     ["Pick a font", "best-fonts-for-resume"],
+    ["lead with education", "education-on-resume"],
+  ],
+  "student-resume-guide": [
+    ["your Education section", "education-on-resume"],
+  ],
+  "resume-with-no-experience": [
+    ["your education section", "education-on-resume"],
+  ],
+  "work-experience-on-resume": [
+    ["educational credentials", "education-on-resume"],
   ],
   "resume-vs-cv-difference": [
     ["how long a resume should be", "how-long-should-a-resume-be"],
