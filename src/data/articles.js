@@ -2402,8 +2402,8 @@ export const articles = [
   },
   {
     "slug": "education-on-resume",
-    "title": "How to Write Education on a Resume (With Examples)",
-    "description": "Where to put education on a resume, what to include for students vs experienced professionals, and formatting best practices.",
+    "title": "How to List Education on a Resume (With Examples)",
+    "description": "Learn how to list education on a resume: where to put it, what to include for students vs experienced professionals, and formatting best practices.",
     "publishedAt": "2026-10-07",
     "intro": "An education section tells an employer what you studied, which qualification you earned, and whether that learning is relevant to the job. It does not need to become a transcript of everything you have completed. The strongest version gives the reader the essential facts quickly, then adds selected detail when it helps explain your readiness. Placement and length depend on the evidence available elsewhere in your resume, rather than a rule that every applicant must follow.",
     "sections": [
