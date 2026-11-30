@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import ResumePreview from "./ResumePreview";
-export default function PreviewViewport({ data, paperRef }) {
+export default function PreviewViewport({ data, paperRef, preview }) {
   const host = useRef(null),
     [size, setSize] = useState({ scale: 1, height: 1123 });
   useEffect(() => {
@@ -29,7 +29,7 @@ export default function PreviewViewport({ data, paperRef }) {
         className="preview-scale"
         style={{ transform: `scale(${size.scale})` }}
       >
-        <ResumePreview ref={paperRef} data={data} />
+        {preview || <ResumePreview ref={paperRef} data={data} />}
       </div>
     </div>
   );

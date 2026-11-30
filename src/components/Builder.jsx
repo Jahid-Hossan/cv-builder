@@ -1,5 +1,6 @@
 "use client";
 import { useRef, useState } from "react";
+import Link from "./SiteLink";
 import { useResume } from "../context/ResumeContext";
 import { validatePersonal } from "../utils/resume";
 import { exportPdf } from "../utils/pdf";
@@ -46,6 +47,11 @@ export default function Builder() {
               : saved
                 ? "Saved on this device"
                 : "Changes save automatically on this device"}
+          </p>
+          <p className="help">
+            <Link href="/cover-letter">
+              Write a matching cover letter →
+            </Link>
           </p>
         </div>
         <div className="export-actions">

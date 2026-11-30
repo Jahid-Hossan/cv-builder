@@ -105,7 +105,7 @@ export function measureResume(element) {
   } finally { clone.remove(); }
 }
 
-export async function renderMeasuredResume(layout, fonts = fontFiles) {
+export async function renderMeasuredResume(layout, fonts = fontFiles, title = 'Resume') {
   const [{ createElement: h }, { pdf, Document, Page, Text, View, Font }] = await Promise.all([
     import('react'), import('@react-pdf/renderer'),
   ]);
@@ -115,7 +115,7 @@ export async function renderMeasuredResume(layout, fonts = fontFiles) {
   });
   Font.registerHyphenationCallback(word => [word]);
   const pages = paginateText(layout.runs, layout.height);
-  const doc = h(Document, { title: 'Resume' }, pages.map(({ start, end, inset }, page) => {
+  const doc = h(Document, { title }, pages.map(({ start, end, inset }, page) => {
     const children = [];
     for (const box of layout.boxes) {
       if (box.y >= end || box.y + box.height <= start) continue;
@@ -148,15 +148,15 @@ export async function renderMeasuredResume(layout, fonts = fontFiles) {
   return pdf(doc).toBlob();
 }
 
-export async function createResumePdf(element) {
+export async function createResumePdf(element, title = 'Resume') {
   await document.fonts.ready;
-  return renderMeasuredResume(measureResume(element));
+  return renderMeasuredResume(measureResume(element), undefined, title);
 }
 
-export async function exportPdf(element) {
-  const blob = await createResumePdf(element);
+export async function exportPdf(element, filename = 'resume.pdf', title = 'Resume') {
+  const blob = await createResumePdf(element, title);
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
-  link.href = url; link.download = 'resume.pdf'; link.click();
+  link.href = url; link.download = filename; link.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }

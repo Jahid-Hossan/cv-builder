@@ -36,13 +36,13 @@ test("optional services reject placeholders and unsafe destinations", () => {
 });
 test("metadata uses one canonical production origin and distinct pages", () => {
   const urls = new Set();
-  for (const path of ["/", "/about", "/blog", "/templates", "/builder"]) {
+  for (const path of ["/", "/about", "/blog", "/templates", "/builder", "/cover-letter"]) {
     const meta = pageMetadata(path, "Description", path);
     assert.equal(new URL(meta.alternates.canonical).origin, siteConfig.url);
     assert.equal(meta.openGraph.url, meta.alternates.canonical);
     urls.add(meta.alternates.canonical);
   }
-  assert.equal(urls.size, 5);
+  assert.equal(urls.size, 6);
 });
 test("published resources have substantial distinct content, fixed dates and valid related links", () => {
   assert.equal(new Set(articles.map((p) => p.slug)).size, articles.length);

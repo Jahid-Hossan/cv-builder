@@ -117,7 +117,8 @@ export const articles = [
     "relatedPosts": [
       "resume-format-guide",
       "resume-checklist",
-      "work-experience-on-resume"
+      "work-experience-on-resume",
+      "cover-letter-vs-resume"
     ]
   },
   {
@@ -261,13 +262,87 @@ export const articles = [
             ]
           }
         ]
+      },
+      {
+        "heading": "The three formats compared",
+        "paragraphs": [
+          "The sections above discuss each format in turn. This table puts them side by side so the trade-offs are visible at a glance."
+        ],
+        "table": {
+          "caption": "Chronological, combination and functional formats compared",
+          "columns": [
+            "Format",
+            "How it reads to an ATS",
+            "Best for",
+            "Avoid if"
+          ],
+          "rows": [
+            [
+              "Chronological",
+              "Parses predictably; dates and titles sit in a standard order",
+              "A steady work history in the same field",
+              "Your recent history is unrelated to the target role"
+            ],
+            [
+              "Combination",
+              "Parses well if headings stay standard and the layout stays single-column",
+              "Career changers and varied experience with strong skills",
+              "It buries a strong, directly relevant work history"
+            ],
+            [
+              "Functional",
+              "Hardest to parse and to verify; dates are often unclear",
+              "Rare cases where skills must lead and history is sparse",
+              "A parser or recruiter needs to see when and where you worked"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Pick your format in 30 seconds",
+        "paragraphs": [
+          "Steady history in the field you are applying to: choose chronological. Changing direction, with transferable skills and a mixed history: choose combination, and let the skills section lead. First job or very little history: choose chronological or combination and lead with education, projects and volunteering instead of hiding dates. When in doubt, chronological is the default both parsers and recruiters handle best."
+        ]
+      },
+      {
+        "heading": "Frequently asked questions about resume formats",
+        "faq": true,
+        "subsections": [
+          {
+            "heading": "Which resume format is best for ATS?",
+            "paragraphs": [
+              "Reverse-chronological, in a single column with standard headings. It is the format parsing software and recruiters both read most predictably."
+            ]
+          },
+          {
+            "heading": "Should I use a functional resume?",
+            "paragraphs": [
+              "Rarely. It hides the dates and employers that recruiters use to verify experience, and parsers struggle with it. A combination format usually solves the same problem — leading with skills — without hiding your history."
+            ]
+          },
+          {
+            "heading": "Chronological or combination — which should I pick?",
+            "paragraphs": [
+              "Chronological if your recent roles are directly relevant. Combination if you are changing direction and your skills are more relevant than your job titles. The comparison table above sets out the trade-offs."
+            ]
+          },
+          {
+            "heading": "Does my resume format affect the education section?",
+            "paragraphs": [
+              "Yes. Format decides where education sits: near the top for students and career changers, after experience for established professionals. The education guide works through placement in detail."
+            ]
+          }
+        ]
       }
     ],
     "relatedPosts": [
       "achievement-based-resume-bullets",
       "resume-checklist",
-      "best-fonts-for-resume"
-    ]
+      "best-fonts-for-resume",
+      "education-on-resume",
+      "resume-keywords-guide"
+    ],
+    "updatedAt": "2026-11-30"
   },
   {
     "slug": "resume-checklist",
@@ -415,7 +490,9 @@ export const articles = [
     "relatedPosts": [
       "common-resume-mistakes",
       "tailor-resume-job-description",
-      "ats-resume-guide"
+      "ats-resume-guide",
+      "education-on-resume",
+      "how-to-list-skills-on-resume"
     ]
   },
   {
@@ -529,13 +606,106 @@ export const articles = [
             ]
           }
         ]
+      },
+      {
+        "heading": "Make your resume ATS-friendly in 6 steps",
+        "paragraphs": [
+          "Step 1: start from a single-column template with a standard structure. Step 2: use standard section headings — Experience, Education, Skills — that parsing software recognises. Step 3: take keywords from the job posting and use them only where they truthfully describe your work. Step 4: give skills their own section as well as showing them inside experience bullets. Step 5: use a common font at a readable size. Step 6: export the file format the employer asks for — this builder exports a PDF with selectable text, which parsing software can read as real text rather than as a picture of words.",
+          "Before and after: “Responsible for stock tasks” becomes “Maintained inventory records in Excel and flagged stock discrepancies during weekly counts.” The second version carries the posting's own words — inventory records, discrepancies, counts — attached to work the writer actually did. That is the whole technique: the employer's vocabulary, your evidence."
+        ]
+      },
+      {
+        "heading": "What parses well and what breaks parsing",
+        "paragraphs": [
+          "Applicant tracking systems read structure before they judge content. This table contrasts the choices that survive parsing with the ones that commonly scramble a file."
+        ],
+        "table": {
+          "caption": "ATS-safe choices versus risky choices",
+          "columns": [
+            "Element",
+            "Parses well",
+            "Risky"
+          ],
+          "rows": [
+            [
+              "Layout",
+              "Single column, sections in a natural reading order",
+              "Two columns, text boxes and sidebars that reorder lines"
+            ],
+            [
+              "Headings",
+              "Standard words: Experience, Education, Skills",
+              "Creative headings the software cannot classify"
+            ],
+            [
+              "Contact details",
+              "Plain text at the top of the document",
+              "Contact details locked inside headers, footers or images"
+            ],
+            [
+              "Fonts",
+              "Common fonts at readable sizes",
+              "Decorative fonts or text saved as an image"
+            ],
+            [
+              "File format",
+              "The format the employer requested, with selectable text",
+              "A scanned image or a format the posting did not ask for"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Check your resume in one minute",
+        "paragraphs": [
+          "Select all of the text in your exported file, copy it, and paste it into a plain-text editor. If the pasted version reads in the right order — contact details, then sections in sequence, no missing or jumbled lines — a parser is likely to read it the same way. If the paste comes out scrambled, the layout, not your content, is the problem: switch to a simpler template and test again. This works because a file with selectable text exposes its real reading order, while an image-based file exposes nothing at all."
+        ]
+      },
+      {
+        "heading": "Frequently asked questions about ATS-friendly resumes",
+        "faq": true,
+        "subsections": [
+          {
+            "heading": "Should I send my resume as PDF or Word?",
+            "paragraphs": [
+              "Send the format the job posting asks for. If it does not specify, a PDF with selectable text preserves your layout and is read correctly by modern systems. Follow any explicit instruction over a general preference."
+            ]
+          },
+          {
+            "heading": "How long should an ATS-friendly resume be?",
+            "paragraphs": [
+              "Length rules are the same as for any resume: usually one page early in a career and up to two with substantial relevant experience. Parsing software does not reward longer files; relevance does the work."
+            ]
+          },
+          {
+            "heading": "Which resume format is best for ATS?",
+            "paragraphs": [
+              "A reverse-chronological, single-column format with standard headings is the safest default, because both parsers and recruiters read it predictably. The format guide compares the alternatives in detail."
+            ]
+          },
+          {
+            "heading": "Can an ATS read a two-column resume?",
+            "paragraphs": [
+              "Some modern systems can, but older parsers may read across the columns and scramble the order. If you use two columns, run the one-minute copy-and-paste check above and keep only a version that pastes in the right order."
+            ]
+          },
+          {
+            "heading": "Do keywords guarantee I will pass an ATS?",
+            "paragraphs": [
+              "No. Keywords help software match your document to the posting, but they must be backed by real experience a recruiter can verify. Stuffing repeated terms into a file is visible, unconvincing and can be filtered out."
+            ]
+          }
+        ]
       }
     ],
     "relatedPosts": [
       "resume-format-guide",
       "tailor-resume-job-description",
-      "achievement-based-resume-bullets"
-    ]
+      "achievement-based-resume-bullets",
+      "resume-keywords-guide",
+      "how-to-write-resume-summary"
+    ],
+    "updatedAt": "2026-11-30"
   },
   {
     "slug": "resume-formats-by-industry",
@@ -894,7 +1064,8 @@ export const articles = [
     "relatedPosts": [
       "resume-format-guide",
       "resume-checklist",
-      "work-experience-on-resume"
+      "work-experience-on-resume",
+      "resume-maker-vs-resume-builder"
     ]
   },
   {
@@ -1216,7 +1387,8 @@ export const articles = [
     "relatedPosts": [
       "achievement-based-resume-bullets",
       "tailor-resume-job-description",
-      "resume-format-guide"
+      "resume-format-guide",
+      "cover-letter-vs-resume"
     ]
   },
   {
@@ -1337,7 +1509,8 @@ export const articles = [
     "relatedPosts": [
       "achievement-based-resume-bullets",
       "common-resume-mistakes",
-      "resume-checklist"
+      "resume-checklist",
+      "resume-formats-by-industry"
     ]
   },
   {
@@ -1453,13 +1626,91 @@ export const articles = [
             ]
           }
         ]
+      },
+      {
+        "heading": "Example skill lists by job family",
+        "paragraphs": [
+          "Copy-ready starting points — keep only the skills you can evidence, and prove each one in an experience bullet or project description.",
+          "Customer service: resolving customer enquiries, complaint handling, order processing, CRM data entry, telephone manner, handling payments.",
+          "Administration and accounting support: Excel spreadsheets, invoice processing, data entry, document filing, scheduling, reconciling simple records.",
+          "Retail: point-of-sale systems, stock replenishment, visual merchandising basics, cash handling, loss-prevention routines.",
+          "IT support: Windows troubleshooting, hardware setup, ticket logging, network basics, user account administration, clear written instructions.",
+          "Healthcare support: patient records, appointment scheduling, hygiene and safety procedures, confidentiality, calm communication under pressure."
+        ]
+      },
+      {
+        "heading": "Where each kind of skill belongs",
+        "paragraphs": [
+          "A skill earns its place twice: once in the skills section, where it can be found quickly, and once inside your experience, where it is proved. This table shows the split."
+        ],
+        "table": {
+          "caption": "Skill types, placement and proof",
+          "columns": [
+            "Skill type",
+            "Where it belongs",
+            "How to prove it"
+          ],
+          "rows": [
+            [
+              "Hard skills",
+              "Skills section and the bullets that used them",
+              "Name the task and result: the sheet maintained, the system operated, the records reconciled"
+            ],
+            [
+              "Soft skills",
+              "Mainly inside experience bullets",
+              "Show the behaviour in a real situation rather than claiming the trait"
+            ],
+            [
+              "Tools and software",
+              "Skills section, named exactly",
+              "Say what you produced with the tool, not just that you know it"
+            ],
+            [
+              "Languages",
+              "Their own line, with an honest level",
+              "State speaking, reading and writing levels separately if they differ"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Frequently asked questions about listing skills",
+        "faq": true,
+        "subsections": [
+          {
+            "heading": "How many skills should I put on a resume?",
+            "paragraphs": [
+              "Usually eight to twelve well-chosen skills that match the posting. A short list you can prove beats a long list assembled from other people's job descriptions."
+            ]
+          },
+          {
+            "heading": "Should I rate my skill level?",
+            "paragraphs": [
+              "Avoid bars, stars and percentages — they are unmeasurable and some parsers read them as stray characters. Plain words such as working knowledge or advanced are clearer, and your bullets should carry the evidence."
+            ]
+          },
+          {
+            "heading": "Hard skills or soft skills — how many of each?",
+            "paragraphs": [
+              "Lead with the hard skills the posting names, then support them with a few soft skills demonstrated in your bullets. Most postings weight provable, job-specific skills first."
+            ]
+          },
+          {
+            "heading": "Should I list skills I am still learning?",
+            "paragraphs": [
+              "You may list a skill you are actively learning if you describe its level honestly and can discuss it at interview. Do not list it at the same weight as skills you have used in real work."
+            ]
+          }
+        ]
       }
     ],
     "relatedPosts": [
       "tailor-resume-job-description",
       "ats-resume-guide",
       "resume-format-guide"
-    ]
+    ],
+    "updatedAt": "2026-11-30"
   },
   {
     "slug": "resume-with-no-experience",
@@ -1580,7 +1831,8 @@ export const articles = [
     "relatedPosts": [
       "student-resume-guide",
       "resume-format-guide",
-      "how-to-list-skills-on-resume"
+      "how-to-list-skills-on-resume",
+      "education-on-resume"
     ]
   },
   {
@@ -1703,7 +1955,8 @@ export const articles = [
     "relatedPosts": [
       "resume-with-no-experience",
       "resume-format-guide",
-      "resume-checklist"
+      "resume-checklist",
+      "education-on-resume"
     ]
   },
   {
@@ -1824,7 +2077,9 @@ export const articles = [
     "relatedPosts": [
       "ats-resume-guide",
       "achievement-based-resume-bullets",
-      "common-resume-mistakes"
+      "common-resume-mistakes",
+      "resume-keywords-guide",
+      "resume-formats-by-industry"
     ]
   },
   {
@@ -1945,7 +2200,8 @@ export const articles = [
     "relatedPosts": [
       "resume-format-guide",
       "common-resume-mistakes",
-      "resume-checklist"
+      "resume-checklist",
+      "resume-maker-vs-resume-builder"
     ]
   },
   {
@@ -2020,17 +2276,56 @@ export const articles = [
           "Return to your evidence note and check each required term against the draft. Confirm that your most relevant experience is easy to find, that abbreviations are clear, and that every claim is supportable. Review spelling, dates, and the employer's upload instructions. Keep a copy of the version you send so that interview preparation uses the same wording. Tailoring a second application should start from your accurate master record.",
           "For the next step, use the related guides on tailoring a resume to a job description, listing skills, and writing achievement-based bullets. They help turn your keyword note into an organized document. Open the resume builder below to assemble your draft, then compare the templates for a layout that keeps the evidence readable. Before submitting, choose the file format the employer requests and check the uploaded result."
         ]
+      },
+      {
+        "heading": "A worked example, from posting to bullet",
+        "paragraphs": [
+          "Take three lines from a sample posting for a warehouse clerk role: “maintain accurate inventory records”, “process delivery documentation” and “experience with Excel stock sheets”. The keyword list is simply the posting's own nouns and verbs: inventory records, delivery documentation, Excel, stock sheets.",
+          "Now the rewrite. Before: “Helped with stock and deliveries.” After: “Maintained inventory records and delivery documentation, updating Excel stock sheets after each dispatch.” Nothing was invented — the same work is described in the employer's words, so both the parser and the recruiter can match it to the posting. That matching, done honestly across the whole document, is the complete method this guide teaches."
+        ]
+      },
+      {
+        "heading": "Frequently asked questions about resume keywords",
+        "faq": true,
+        "subsections": [
+          {
+            "heading": "How many keywords should a resume have?",
+            "paragraphs": [
+              "There is no target number. Cover the posting's main requirements — its skills, tools and responsibilities — wherever you can truthfully evidence them, and stop there. Coverage of real requirements beats a count."
+            ]
+          },
+          {
+            "heading": "Where should keywords go on a resume?",
+            "paragraphs": [
+              "In the skills section for a clear list, and inside experience bullets where the work proves them. A keyword in a bullet with evidence behind it is worth more than the same word repeated in a list."
+            ]
+          },
+          {
+            "heading": "Does keyword stuffing work?",
+            "paragraphs": [
+              "No. Repeating terms, hiding white text or listing skills you do not have is detectable, damages credibility with recruiters, and can be filtered by the very systems it tries to game."
+            ]
+          },
+          {
+            "heading": "Should I copy the job posting's exact phrases?",
+            "paragraphs": [
+              "Use the employer's exact words when they accurately describe your work — that is legitimate matching. Do not paste whole sentences from the posting or claim experience the phrase would imply but you do not have."
+            ]
+          }
+        ]
       }
     ],
     "relatedPosts": [
       "tailor-resume-job-description",
       "how-to-list-skills-on-resume",
-      "achievement-based-resume-bullets"
-    ]
+      "achievement-based-resume-bullets",
+      "ats-resume-guide"
+    ],
+    "updatedAt": "2026-11-30"
   },
   {
     "slug": "education-on-resume",
-    "title": "How to Write Education on a Resume (With Examples)",
+    "title": "How to List Education on a Resume (With Examples)",
     "description": "Where to put education on a resume, what to include for students vs experienced professionals, and formatting best practices.",
     "publishedAt": "2026-10-07",
     "intro": "An education section tells an employer what you studied, which qualification you earned, and whether that learning is relevant to the job. It does not need to become a transcript of everything you have completed. The strongest version gives the reader the essential facts quickly, then adds selected detail when it helps explain your readiness. Placement and length depend on the evidence available elsewhere in your resume, rather than a rule that every applicant must follow.",
@@ -2108,13 +2403,97 @@ export const articles = [
           "Use the plain heading Education and keep each entry visually consistent. Avoid turning the section into a dense table of grades, dates, and abbreviations. Compare the available templates for a layout that gives your qualification enough space without pushing stronger experience off the page. Check that long institution names and ongoing-study dates remain readable in the preview and in the exported document.",
           "Remember that CV Builder's current download is a PDF with selectable text. A clear visual education section does not guarantee that an application system will extract it. Follow the employer's requested format and inspect any education fields populated after upload. Open the builder below to organize your own entries, and use the related student, no-experience, and format guides to decide how much academic detail this application needs."
         ]
+      },
+      {
+        "heading": "Education section examples by career stage",
+        "paragraphs": [
+          "The examples below use the same order the builder's education section keeps: qualification first, then the institution, dates, and only the details that support this application. Copy the structure, not the details — every line must be true for you.",
+          "Recent graduate: BSc Computer Science, University of the People — 2025. GPA 3.7. Relevant coursework: databases, web development, software engineering. Final project: built a scheduling prototype tested with classmates.",
+          "Experienced professional: BA Business Administration, [University name] — 2016. No GPA, no coursework: after several years of relevant work, the degree line alone confirms the qualification and the experience section carries the evidence.",
+          "Degree in progress: MSc Data Analytics, [University name] — expected June 2027. List it as in progress with the expected completion date; do not write a graduation year as if the degree were finished.",
+          "Incomplete degree: BEng Mechanical Engineering, [University name] — 2021–2023, 84 credits completed. Honest credit counts are stronger than implying a finished degree, and they still show the level you reached."
+        ]
+      },
+      {
+        "heading": "Where to put education on your resume",
+        "paragraphs": [
+          "Placement depends on which evidence is strongest for this application. This table summarises the choice; the sections above explain the reasoning in full."
+        ],
+        "table": {
+          "caption": "Where the education section goes, by career stage",
+          "columns": [
+            "Career stage",
+            "Where it goes",
+            "Include / leave out"
+          ],
+          "rows": [
+            [
+              "Student or recent graduate",
+              "Near the top, after contact details and a short summary",
+              "Include relevant coursework, projects and honours; leave out unrelated school detail"
+            ],
+            [
+              "Experienced professional",
+              "After the experience section",
+              "Include the qualification and institution; leave out GPA and coursework"
+            ],
+            [
+              "Career changer with a new qualification",
+              "Before or beside experience, where it supports the change",
+              "Include the new qualification prominently; leave out older, unrelated certificates"
+            ],
+            [
+              "Degree still in progress",
+              "With the rest of your education, marked clearly",
+              "Include expected completion date; never present it as finished"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Frequently asked questions about education on a resume",
+        "faq": true,
+        "subsections": [
+          {
+            "heading": "Should I include my GPA on my resume?",
+            "paragraphs": [
+              "Include it only if you are a student or recent graduate, it is strong for your field (often 3.5 or above), and it supports this application. Experienced professionals usually leave it out; employers then judge the work record instead."
+            ]
+          },
+          {
+            "heading": "Where does education go on a resume?",
+            "paragraphs": [
+              "Near the top if you are a student, recent graduate or career changer whose qualification is the strongest evidence. After experience if your work record is stronger. The placement table above shows the usual choice by career stage."
+            ]
+          },
+          {
+            "heading": "Should I list high school if I have a degree?",
+            "paragraphs": [
+              "No. A completed degree supersedes school qualifications, so high school adds length without adding evidence. List school qualifications only when they are your highest completed level of education."
+            ]
+          },
+          {
+            "heading": "How far back should education go on a resume?",
+            "paragraphs": [
+              "List your highest and most relevant qualifications. Older or lower-level qualifications can be dropped once a higher one is complete, unless a posting specifically asks for them or a certificate is required for the role."
+            ]
+          },
+          {
+            "heading": "How do I list a degree I have not finished?",
+            "paragraphs": [
+              "Write the qualification and institution, mark it as in progress, and give the expected completion date or the credits completed so far. Never use a future graduation date in a way that implies the degree is already awarded."
+            ]
+          }
+        ]
       }
     ],
     "relatedPosts": [
       "student-resume-guide",
       "resume-with-no-experience",
-      "resume-format-guide"
-    ]
+      "resume-format-guide",
+      "how-long-should-a-resume-be"
+    ],
+    "updatedAt": "2026-11-30"
   },
   {
     "slug": "cover-letter-vs-resume",
@@ -2201,7 +2580,8 @@ export const articles = [
     "relatedPosts": [
       "tailor-resume-job-description",
       "how-to-write-resume-summary",
-      "resume-checklist"
+      "resume-checklist",
+      "resume-vs-cv-difference"
     ]
   },
   {
@@ -2273,7 +2653,8 @@ export const articles = [
     "relatedPosts": [
       "resume-format-guide",
       "tailor-resume-job-description",
-      "resume-checklist"
+      "resume-checklist",
+      "resume-vs-cv-difference"
     ]
   }
 ];

@@ -476,6 +476,20 @@ summary h2 {
   padding: 45px 0;
   text-align: center;
 }
+.cover-letter-paper .cover-letter-body p {
+  margin: 0 0 14px;
+  white-space: pre-wrap;
+}
+.cover-letter-paper .cover-letter-body p.preview-empty {
+  margin: 0;
+  padding: 45px 0;
+}
+.cover-letter-subject {
+  font-weight: 700;
+}
+.cover-letter-closing {
+  margin-top: 28px !important;
+}
 .template-ats {
   color: #222;
 }

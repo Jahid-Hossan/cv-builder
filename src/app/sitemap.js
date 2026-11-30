@@ -5,6 +5,7 @@ export default function sitemap() {
   return [
     "",
     "/builder",
+    "/cover-letter",
     "/templates",
     "/about",
     "/privacy",

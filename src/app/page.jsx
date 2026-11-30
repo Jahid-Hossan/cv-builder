@@ -48,6 +48,9 @@ export default function Home() {
           <Link className="text-link" href="/templates">
             Explore templates →
           </Link>
+          <Link className="text-link" href="/cover-letter">
+            Write a cover letter →
+          </Link>
         </div>
         <p className="privacy-line">
           <span aria-hidden="true">◈</span> No accounts. No uploads. Just you
@@ -112,6 +115,7 @@ export default function Home() {
         <ul>
           <li><Link href="/blog/achievement-based-resume-bullets">Write achievement-based resume bullets</Link></li>
           <li><Link href="/blog/how-to-list-skills-on-resume">List your skills on a resume</Link></li>
+          <li><Link href="/blog/education-on-resume">List education on a resume</Link></li>
           <li><Link href="/blog/resume-with-no-experience">Build a resume with no experience</Link></li>
           <li><Link href="/blog/student-resume-guide">Prepare a student resume</Link></li>
           <li><Link href="/blog/tailor-resume-job-description">Tailor your resume to a job description</Link></li>
