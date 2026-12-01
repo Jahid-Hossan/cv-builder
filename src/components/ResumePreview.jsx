@@ -12,6 +12,12 @@ export function SafeLink({ value }) {
     <span>{value}</span>
   );
 }
+export function EmailLink({ value }) {
+  return <a href={`mailto:${value}`}>{value}</a>;
+}
+export function PhoneLink({ value }) {
+  return <a href={`tel:${value.replace(/[\s()-]/g, "")}`}>{value}</a>;
+}
 const labels = {
   summary: "Profile",
   experience: "Experience",
@@ -115,9 +121,9 @@ const ResumePreview = memo(
           </p>
           <h1>{p.fullName || "Your name"}</h1>
           <div className="resume-contact">
-            {[p.email, p.phone, p.location].filter(Boolean).map((v, i) => (
-              <span key={i}>{v}</span>
-            ))}
+            {p.email && <EmailLink value={p.email} />}
+            {p.phone && <PhoneLink value={p.phone} />}
+            {p.location && <span>{p.location}</span>}
             {p.website && <SafeLink value={p.website} />}{" "}
             {p.linkedin && <SafeLink value={p.linkedin} />}
           </div>

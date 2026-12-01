@@ -2,7 +2,7 @@
 import { forwardRef, memo } from "react";
 import { FONTS } from "../data/resume";
 import { coverLetterParagraphs } from "../utils/coverLetter";
-import { SafeLink } from "./ResumePreview";
+import { SafeLink, EmailLink, PhoneLink } from "./ResumePreview";
 
 function formatLetterDate(value) {
   const date = value ? new Date(`${value}T00:00:00`) : new Date();
@@ -50,11 +50,9 @@ const CoverLetterPreview = memo(
           </p>
           <h1>{sender.fullName || "Your name"}</h1>
           <div className="resume-contact">
-            {[sender.email, sender.phone, sender.location]
-              .filter(Boolean)
-              .map((v, i) => (
-                <span key={i}>{v}</span>
-              ))}
+            {sender.email && <EmailLink value={sender.email} />}
+            {sender.phone && <PhoneLink value={sender.phone} />}
+            {sender.location && <span>{sender.location}</span>}
             {sender.website && <SafeLink value={sender.website} />}{" "}
             {sender.linkedin && <SafeLink value={sender.linkedin} />}
           </div>

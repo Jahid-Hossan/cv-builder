@@ -79,9 +79,11 @@ export function measureResume(element) {
           runs.push({ text: list.tagName === 'OL' ? `${Array.from(list.children).indexOf(li) + 1}.` : '•',
             x: left - 16, y, height: rect.height, width: 14, style: styleFor(li) });
         }
-        if (!current || Math.abs(current.y - y) > 1) {
+        const anchor = parent.closest('a');
+        const link = anchor ? anchor.href : null;
+        if (!current || Math.abs(current.y - y) > 1 || current.link !== link) {
           current = { text: '', x: rect.left - origin.left, y, height: rect.height,
-            width: 0, style: styleFor(parent) };
+            width: 0, style: styleFor(parent), link };
           runs.push(current);
         }
         current.text += char;
@@ -106,7 +108,7 @@ export function measureResume(element) {
 }
 
 export async function renderMeasuredResume(layout, fonts = fontFiles, title = 'Resume') {
-  const [{ createElement: h }, { pdf, Document, Page, Text, View, Font }] = await Promise.all([
+  const [{ createElement: h }, { pdf, Document, Page, Text, View, Font, Link }] = await Promise.all([
     import('react'), import('@react-pdf/renderer'),
   ]);
   for (const [family, sources] of Object.entries(fonts)) Font.register({ family,
@@ -136,12 +138,17 @@ export async function renderMeasuredResume(layout, fonts = fontFiles, title = 'R
       if (run.y < start || run.y >= end) continue;
       const { textTransform, ...textStyle } = run.style;
       const text = textTransform === 'uppercase' ? run.text.toUpperCase() : run.text;
-      children.push(h(Text, { key: `text-${children.length}`, wrap: false, style: {
+      const style = {
         ...textStyle, fontSize: textStyle.fontSize * SCALE,
         letterSpacing: textStyle.letterSpacing * SCALE, position: 'absolute',
         left: run.x * SCALE, top: (run.y - start + inset) * SCALE,
         width: (run.width + 20) * SCALE, lineHeight: 1,
-      } }, text));
+      };
+      if (run.link) {
+        children.push(h(Link, { key: `text-${children.length}`, src: run.link, style }, text));
+      } else {
+        children.push(h(Text, { key: `text-${children.length}`, wrap: false, style }, text));
+      }
     }
     return h(Page, { key: page, size: 'A4', style: { width: 595.28, height: 841.89 } }, children);
   }));
