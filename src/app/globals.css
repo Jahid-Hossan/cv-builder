@@ -518,6 +518,9 @@ summary h2 {
   background: var(--resume-color);
   border: 0;
 }
+.template-modern .cover-letter-body {
+  padding: 30px 42px 48px;
+}
 .template-modern .resume-header h1 {
   color: white;
 }
